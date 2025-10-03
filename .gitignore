@@ -1,0 +1,53 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+salesforce-field-filter
+filter-fields-data-extension
+filter-fields-data-extension.exe
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool, specifically when used with LiteIDE
+*.out
+
+# Dependency directories (remove the comment below to include it)
+# vendor/
+
+# Go workspace file
+go.work
+
+# Generated output files (but allow example files)
+filtered_data_extensions_*.csv
+!filtered_data_extensions_example.csv
+output.txt
+!output_example.txt
+*.log
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Credentials and config files (if you create them)
+config.json
+credentials.json
+.env
+.env.local
+
+# Build artifacts
+build/
+dist/

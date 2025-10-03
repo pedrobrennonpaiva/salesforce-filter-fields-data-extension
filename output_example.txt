@@ -1,0 +1,23 @@
+2024-10-03 16:55:00 Start search for fields: [email, clientid, customerkey]
+2024-10-03 16:55:01 Fetching all Data Extensions...
+2024-10-03 16:55:05 Found 1,250 Data Extensions. Looking for fields...
+Progress: 100/1250 Data Extensions processed (8.0%)
+Progress: 200/1250 Data Extensions processed (16.0%)
+Progress: 300/1250 Data Extensions processed (24.0%)
+Progress: 400/1250 Data Extensions processed (32.0%)
+Progress: 500/1250 Data Extensions processed (40.0%)
+Progress: 600/1250 Data Extensions processed (48.0%)
+Progress: 700/1250 Data Extensions processed (56.0%)
+Progress: 800/1250 Data Extensions processed (64.0%)
+Progress: 900/1250 Data Extensions processed (72.0%)
+Progress: 1000/1250 Data Extensions processed (80.0%)
+Progress: 1100/1250 Data Extensions processed (88.0%)
+Progress: 1200/1250 Data Extensions processed (96.0%)
+Progress: 1250/1250 Data Extensions processed (100.0%)
+✅ Processing completed in 2m45s. Found 45 matching Data Extensions.
+Results exported to: filtered_data_extensions_example.csv
+Found 45 Data Extensions with matching fields out of 1,250 total Data Extensions.
+Field occurrence statistics:
+  - email: found in 35 Data Extensions
+  - clientid: found in 18 Data Extensions
+  - customerkey: found in 22 Data Extensions
